@@ -29,7 +29,7 @@ Bot: [Variable vs constant]
 ## How to run
 
 ```bash
-git clone https://github.com/<your-username>/python-qa-chatbot.git
+git clone https://github.com/sujitgawade893/python-qa-chatbot.git
 cd python-qa-chatbot
 python python_chatbot.py
 ```
